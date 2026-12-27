@@ -4,6 +4,10 @@ Un lead remplit le formulaire de démo → **Apps Script** vérifie le consentem
 
 ![infographie](docs/infographic.svg)
 
+> **Statut : projet clos, novembre 2026.** Exercice réalisé à partir d'un sujet imposé, pour une entreprise fictive. Il n'a jamais servi à démarcher de vraies personnes. Le calcul du score est testé ; l'agent se teste par un appel web, sans numéro de téléphone.
+
+*In English: a voice agent that calls a lead back, says it is an AI, asks qualifying questions and writes a score out of 100 to a Google Sheet. It checks consent and legal calling hours first. Closed exercise, for a fictional company.*
+
 ## Structure
 | Fichier | Rôle |
 |---|---|
@@ -49,7 +53,7 @@ Répondeur / pas de réponse → `No answer` + relance (max 3) · refus de l'IA 
 ## Conformité (démarchage téléphonique)
 Lun–ven 10h–13h / 14h–20h (Europe/Paris) · consentement explicite horodaté, valable 1 an, preuve conservée 3 ans · opposition respectée immédiatement.
 
-## Écarts avec le sujet
+## Choix par rapport au sujet
 Le JSON du sujet n'a ni `last_name` ni score alors que le dashboard exige le nom : ajout de `contact.last_name`, `lead_id` et calcul du score dans Apps Script (non envoyé par le LLM).
 
 ## Souveraineté
