@@ -9,7 +9,7 @@ Aucun numéro ni opérateur : on parle à l'agent depuis le navigateur. Utilise 
 
 Dans un appel web il n'y a pas de variables (`first_name`, `company_name`…) : donne ton prénom et ton entreprise à l'oral, l'agent les extrait. Le lead n'existe pas dans `Leads` : la taille d'entreprise est inconnue (7 points neutres sur le score).
 
-## Scénarios à filmer
+## Scénarios de test
 | Scénario | Ce qu'il faut dire | Résultat attendu |
 |---|---|---|
 | SQL | Directeur IT décideur, ISO 27001, < 1 mois, budget validé | `SQL`, score élevé, RDV proposé |

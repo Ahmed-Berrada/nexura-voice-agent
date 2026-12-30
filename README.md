@@ -44,6 +44,8 @@ Si `VAPI_PHONE_NUMBER_ID` est vide, le lead passe au statut `Ready (web call)`. 
 
 Les règles de conformité restent appliquées : opposition, consentement et plage horaire (avec une alerte de confirmation hors plage).
 
+Pour tester l'agent sans la Sheet, voir les [scénarios de test](docs/web-test.md).
+
 ## Score /100 (calculé côté code)
 Autorité 30 · Budget 30 · Délai 25 · Cible 15. **≥ 70 ⇒ SQL**, sinon Nurturing. Micro-entreprise (< 5 salariés) ⇒ toujours Nurturing.
 
